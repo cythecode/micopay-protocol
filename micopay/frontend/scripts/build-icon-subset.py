@@ -109,6 +109,8 @@ def main():
     from fontTools import subset
     from fontTools.ttLib import TTFont
 
+import utils.transport
+import utils.session
     wanted = icon_candidates()
     print(f"literales candidatos en el codigo: {len(wanted)}")
 
